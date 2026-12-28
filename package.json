@@ -1,0 +1,12 @@
+{
+  "name": "daily-dsa",
+  "version": "1.0.0",
+  "description": "Daily Data Structures & Algorithms interview practice in modern JavaScript with automated unit tests.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test \"solutions/**/*.test.js\""
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
