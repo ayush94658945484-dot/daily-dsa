@@ -4,7 +4,7 @@ Curated high-frequency patterns commonly asked in Software Engineering interview
 
 ## 01 — Arrays & Hashing (8)
 1. [x] Two Sum (Easy)
-2. [ ] Contains Duplicate (Easy)
+2. [x] Contains Duplicate (Easy)
 3. [ ] Valid Anagram (Easy)
 4. [ ] Group Anagrams (Medium)
 5. [ ] Top K Frequent Elements (Medium)

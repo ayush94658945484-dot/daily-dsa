@@ -4,7 +4,7 @@ A structured, interview-focused repository of **Data Structures & Algorithms** s
 
 ![Language](https://img.shields.io/badge/Language-JavaScript%20(ES2024)-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Runtime](https://img.shields.io/badge/Runtime-Node.js%2024+-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Solved](https://img.shields.io/badge/Solved-1%20%2F%2060-0A66C2?style=flat-square)
+![Solved](https://img.shields.io/badge/Solved-2%20%2F%2060-0A66C2?style=flat-square)
 ![Tests](https://img.shields.io/badge/Tests-Passing-2EA44F?style=flat-square)
 
 ---
@@ -13,18 +13,18 @@ A structured, interview-focused repository of **Data Structures & Algorithms** s
 
 | Metric | Value |
 | :--- | :--- |
-| **Total Solved** | 1 / 60 |
-| **Easy** | 1 |
+| **Total Solved** | 2 / 60 |
+| **Easy** | 2 |
 | **Medium** | 0 |
 | **Hard** | 0 |
 | **Current Focus** | Arrays & Hashing |
-| **Last Updated** | 2026-12-27 |
+| **Last Updated** | 2026-12-28 |
 
 ### Topic Breakdown
 
 | # | Topic | Solved | Total | Status |
 | :---: | :--- | :---: | :---: | :---: |
-| 01 | Arrays & Hashing | 1 | 8 | 🟡 In Progress |
+| 01 | Arrays & Hashing | 2 | 8 | 🟡 In Progress |
 | 02 | Two Pointers | 0 | 5 | ⚪ Upcoming |
 | 03 | Sliding Window | 0 | 5 | ⚪ Upcoming |
 | 04 | Stack | 0 | 5 | ⚪ Upcoming |
@@ -43,6 +43,7 @@ A structured, interview-focused repository of **Data Structures & Algorithms** s
 | Day | # | Problem | Topic | Difficulty | Time | Space | Solution |
 | :---: | :---: | :--- | :--- | :---: | :---: | :---: | :---: |
 | 1 | 001 | Two Sum | Arrays & Hashing | Easy | `O(n)` | `O(n)` | [Code](./solutions/01-arrays-and-hashing/001-two-sum/solution.js) · [Tests](./solutions/01-arrays-and-hashing/001-two-sum/solution.test.js) |
+| 2 | 002 | Contains Duplicate | Arrays & Hashing | Easy | `O(n)` | `O(n)` | [Code](./solutions/01-arrays-and-hashing/002-contains-duplicate/solution.js) · [Tests](./solutions/01-arrays-and-hashing/002-contains-duplicate/solution.test.js) |
 
 ---
 

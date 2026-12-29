@@ -1,7 +1,7 @@
 {
   "totalPlanned": 60,
-  "solvedCount": 1,
-  "lastUpdated": "2026-12-27",
+  "solvedCount": 2,
+  "lastUpdated": "2026-12-28",
   "solved": [
     {
       "day": 1,
@@ -14,10 +14,21 @@
       "time": "O(n)",
       "space": "O(n)",
       "date": "2026-12-27"
+    },
+    {
+      "day": 2,
+      "id": "002",
+      "slug": "contains-duplicate",
+      "title": "Contains Duplicate",
+      "topicDir": "01-arrays-and-hashing",
+      "topic": "Arrays & Hashing",
+      "difficulty": "Easy",
+      "time": "O(n)",
+      "space": "O(n)",
+      "date": "2026-12-28"
     }
   ],
   "queue": [
-    { "id": "002", "slug": "contains-duplicate", "title": "Contains Duplicate", "topicDir": "01-arrays-and-hashing", "topic": "Arrays & Hashing", "difficulty": "Easy" },
     { "id": "003", "slug": "valid-anagram", "title": "Valid Anagram", "topicDir": "01-arrays-and-hashing", "topic": "Arrays & Hashing", "difficulty": "Easy" },
     { "id": "004", "slug": "group-anagrams", "title": "Group Anagrams", "topicDir": "01-arrays-and-hashing", "topic": "Arrays & Hashing", "difficulty": "Medium" },
     { "id": "005", "slug": "top-k-frequent-elements", "title": "Top K Frequent Elements", "topicDir": "01-arrays-and-hashing", "topic": "Arrays & Hashing", "difficulty": "Medium" },
